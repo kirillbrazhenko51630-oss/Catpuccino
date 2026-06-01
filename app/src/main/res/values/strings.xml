@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name" translatable="false">Cappuccino</string>
+    <string name="toppings">TOPS</string>
+    <string name="whipped_cream">Whipped Cream</string>
+    <string name="chocolate">Chocolate</string>
+    <string name="quantity">QUANTITY</string>
+    <string name="order">ORDER</string>
+    <string name="order_summary">ORDER SUMMARY</string>
+    <string name="hint_name">Enter your name</string>
+    <string name="total_label">Total: $0</string>
+</resources>

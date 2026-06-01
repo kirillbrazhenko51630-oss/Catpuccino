@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Catpuccino</string>
+    <string name="toppings">ДОБАВКИ</string>
+    <string name="whipped_cream">Взбитые Сливки</string>
+    <string name="chocolate">Шоколад</string>
+    <string name="quantity">КОЛИЧЕСТВО</string>
+    <string name="order">ЗАКАЗАТЬ</string>
+    <string name="order_summary">Итоговая сумма</string>
+    <string name="hint_name">Введите ваше ФИО</string>
+    <string name="total_label">Итого: $0</string>
+</resources>
